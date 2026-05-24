@@ -1,16 +1,26 @@
-## Hi there 👋
+### Ümran Akın
 
-<!--
-**umranakin/umranakin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Professional & Web Developer — Ankara, Turkey
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+
+- [muratyıldırım.com](https://www.xn--muratyldrm-2ubcb.com) — Full-stack real estate web app with Python automation
+- BİLEN — Offline corporate IT asset management system
+
+---
+
+**Certifications**
+
+Google IT Support · Google AI Essentials · BTK Academy (12 certificates)
+
+---
+
+**Stack**
+
+Python · Flask · Next.js · TypeScript · Supabase · SQLite · Linux · Networking
+
+---
+
+`umranakin12@gmail.com`
